@@ -106,7 +106,7 @@ export const LogoutModal = ({ isOpen, onClose }: LogoutModalProps) => {
             <AlertTriangle size={24} />
           </div>
           <div className="sso-warning-text">
-            <h4>Сквозная авторизация экосистемы chalysh.pro</h4>
+            <h4>Сквозная авторизация экосистемы chalysh.dev</h4>
             <p>
               Выход будет выполнен во всех подключенных веб-приложениях экосистемы
               (HealthChecker, Брелоки, Ретроспектива, Валидатор ТЗ, Space Shooter, ChalyshAuth).
@@ -157,7 +157,7 @@ export const LogoutModal = ({ isOpen, onClose }: LogoutModalProps) => {
                   🚪 Выйти со всех сразу
                 </span>
                 <span className="logout-option-desc">
-                  Полный выход из обоих аккаунтов во всех сервисах chalysh.pro.
+                  Полный выход из обоих аккаунтов во всех сервисах chalysh.dev.
                 </span>
               </div>
               <Button variant="danger" size="sm" onClick={handleLogoutAll}>
